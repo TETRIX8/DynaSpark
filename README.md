@@ -1,3 +1,11 @@
+# DynaSpark API
+
+Сохранил документацию DynaSpark. Здесь можно посмотреть интерфейс API и перейти к примерам авторов.
+
+Исходный репозиторий — [Th3-AI/DynaSpark](https://github.com/Th3-AI/DynaSpark).
+
+`#api` `#документация` `#генерация`
+
 # DynaSpark API Documentation 🌟
 
 <div align="center">
@@ -309,4 +317,4 @@ Made with ❤️ by [Th3-C0der](https://github.com/Th3-C0der)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Th3-C0der)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://coff.ee/th3coder)
 
-</div> 
+</div>
